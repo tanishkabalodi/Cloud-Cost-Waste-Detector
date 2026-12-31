@@ -1,0 +1,5 @@
+resource_id,resource_type,region,status,estimated_monthly_usd,basis
+i-demo-stopped,ec2_stopped,us-east-1,stopped,0.0,Stopped compute only; storage billed separately
+vol-demo-001,ebs_unattached,us-east-1,available,8.0,Illustrative capacity rate; excludes IOPS and throughput
+eipalloc-demo-001,elastic_ip_unattached,us-east-1,unassociated,3.65,Illustrative public IPv4 rate: $0.005/hour × 730 hours
+arn:demo:loadbalancer/app/unused/001,load_balancer_idle,us-east-1,zero observed activity for 14 days,16.43,Illustrative base hourly rate; excludes usage units

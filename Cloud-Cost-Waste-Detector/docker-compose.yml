@@ -1,0 +1,5 @@
+services:
+  detector:
+    build: .
+    volumes:
+      - ./reports-data:/data

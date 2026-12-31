@@ -1,0 +1,10 @@
+Cloud Cost Waste Detector
+Scan: 2026-12-31T15:23:00.202550+00:00
+Approximate USD estimates only; not AWS billing data.
+Estimated monthly total: $28.08 (0 unpriced)
+
+Resource breakdown
+us-east-1 | ec2_stopped | i-demo-stopped | $0.00
+us-east-1 | ebs_unattached | vol-demo-001 | $8.00
+us-east-1 | elastic_ip_unattached | eipalloc-demo-001 | $3.65
+us-east-1 | load_balancer_idle | arn:demo:loadbalancer/app/unused/001 | $16.43
